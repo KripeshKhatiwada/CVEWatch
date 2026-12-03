@@ -64,6 +64,6 @@ pip install pytest
 python -m pytest -q
 ```
 
-Tests use temporary SQLite databases and mocked upstream responses. No real notifications are sent.
+Tests use temporary SQLite databases and mocked upstream responses. No real notifications are sent. No need for that yet.
 
 Official provider docs: [OSV query](https://google.github.io/osv.dev/post-v1-query/), [NVD CVE API](https://nvd.nist.gov/developers/vulnerabilities), [NVD CPE API](https://nvd.nist.gov/developers/products), [ntfy publishing](https://docs.ntfy.sh/publish/), [CVSS](https://www.first.org/cvss/).
