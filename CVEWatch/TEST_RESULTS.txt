@@ -1,0 +1,11 @@
+CVEWatch build verification
+
+PASS: python -m pytest -q — 7 passed.
+PASS: node --check app/static/app.js — JavaScript syntax.
+PASS: python -m compileall -q app — Python syntax.
+
+Covered: CVSS boundaries and a known v3 vector; exact OSV query and pagination; NVD exact CPE request and conservative applicability; alias deduplication; severity escalation; repeat-scan suppression; historical revision changes; failed checks retaining findings; restart persistence; API CRUD and local security checks; durable delivery retry and redacted errors.
+
+NOT VERIFIED: Chromium browser navigation was blocked by the execution environment (ERR_BLOCKED_BY_ADMINISTRATOR). Live OSV/NVD network responses, real SMTP/ntfy delivery, Docker builds, clean dependency installation, and CVSS v4 vector parsing with the external cvss dependency were not tested. Tests used the installed Python dependencies and the built-in v3 scoring fallback. No credentials or live notifications were used.
+
+Known limitations: NVD complex configurations are intentionally pending, not a complete CPE applicability engine. OSV remediation versions are reported as candidates, not verified upgrade recommendations. Inbox history is limited to the latest 1,000 events in the interface. Source requests require internet; service must remain running. UI is an original design inspired by the supplied brief, not verified against the current Antigravity interface.
