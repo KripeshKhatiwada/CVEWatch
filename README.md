@@ -1,7 +1,7 @@
 # CVEWatch
 **Your stack. Always watched.**
 
-A local-first, defensive vulnerability watchlist. Add exact versions, see relevant High/Critical advisory events, and receive optional email or phone push notifications. No AI, no scanner, no cloud account, no JavaScript build system. The workspace is an original dark/light design inspired by the supplied Antigravity-style specification.
+A local-first, defensive vulnerability watchlist. Add exact versions, see relevant High/Critical advisory events, and receive optional email or phone push notifications. No AI, no scanner, no cloud account, no JavaScript build system. 
 
 ## Start (Linux/macOS)
 
@@ -64,6 +64,6 @@ pip install pytest
 python -m pytest -q
 ```
 
-Tests use temporary SQLite databases and deterministic mocked upstream responses. No real notifications are sent. `TEST_RESULTS.txt` records the checks performed before packaging. The original requested design and implementation brief is included as `BUILD_SPEC.txt` for comparison. Not every acceptance item in that document is fully verified.
+Tests use temporary SQLite databases and mocked upstream responses. No real notifications are sent.
 
 Official provider docs: [OSV query](https://google.github.io/osv.dev/post-v1-query/), [NVD CVE API](https://nvd.nist.gov/developers/vulnerabilities), [NVD CPE API](https://nvd.nist.gov/developers/products), [ntfy publishing](https://docs.ntfy.sh/publish/), [CVSS](https://www.first.org/cvss/).

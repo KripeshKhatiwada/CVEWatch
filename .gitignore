@@ -19,3 +19,11 @@ __pycache__/
 *.sqlite3
 dist/
 build/
+.env
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+*.zip
